@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "public-copy-scan-before-commit",
+      "trigger": "PreToolUse",
+      "matcher": "^execute_bash$",
+      "action": {
+        "type": "command",
+        "command": "node scripts/hook-pre-commit-scan.mjs"
+      },
+      "timeout": 60
+    }
+  ]
+}

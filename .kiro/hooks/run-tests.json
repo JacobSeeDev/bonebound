@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "run-tests-on-rules-or-test-change",
+      "trigger": "PostFileSave",
+      "matcher": "(^|/)(src/rules/|tests/).*\\.js$",
+      "action": {
+        "type": "command",
+        "command": "node scripts/hook-run-tests.mjs"
+      },
+      "timeout": 180
+    },
+    {
+      "name": "run-tests-on-rules-or-test-create",
+      "trigger": "PostFileCreate",
+      "matcher": "(^|/)(src/rules/|tests/).*\\.js$",
+      "action": {
+        "type": "command",
+        "command": "node scripts/hook-run-tests.mjs"
+      },
+      "timeout": 180
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "public-copy-scan-on-request",
+      "trigger": "UserPromptSubmit",
+      "action": {
+        "type": "command",
+        "command": "node scripts/hook-scan-on-request.mjs"
+      },
+      "timeout": 60
+    }
+  ]
+}
