@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2307060c'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%239a7aff'/%3E%3C/svg%3E" />
+  <title>Bonebound</title>
+  <style>
+    html, body {
+      margin: 0; padding: 0;
+      background: #07060c;
+      height: 100%;
+      overflow: hidden;
+      touch-action: none;
+      overscroll-behavior: none;
+    }
+    #wrap {
+      position: fixed; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at center, #0d0b16 0%, #07060c 70%);
+    }
+    canvas#game {
+      display: block;
+      background: #07060c;
+      image-rendering: auto;
+      box-shadow: 0 0 80px rgba(20, 10, 40, 0.9);
+      touch-action: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
